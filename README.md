@@ -1,6 +1,10 @@
 # Fazer - Public Smart Contracts & Technical Verification
 
-**Fazer** ([fazer.pro](https://fazer.pro)) is an onchain social payment app built on **Base Mainnet (Chain ID 8453)**. Users can send USDC or Base tokenized stocks to X, Discord, Telegram, Email, and GitHub handles with optional claim passwords and automatic refund timers, swap into tokenized equities via LI.FI, borrow and earn yield on Morpho vaults, message and call over end-to-end encrypted chat, and pay directly across X with the Fazer Chrome Extension and floating Fazer Orb - all powered by Coinbase Developer Platform (CDP) Smart Accounts and CDP Paymaster gas sponsorship.
+**Fazer** ([fazer.pro](https://fazer.pro)) is an onchain social payment app built on **Base Mainnet (Chain ID 8453)**. 
+
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/12bace69-d4a4-49fa-b6dd-2d6cfc11eaba" />
+
+Users can send USDC or Base tokenized stocks to X, Discord, Telegram, Email, and GitHub handles with optional claim passwords and automatic refund timers, swap into tokenized equities via LI.FI, borrow and earn yield on Morpho vaults, message and call over end-to-end encrypted chat, and pay directly across X with the Fazer Chrome Extension and floating Fazer Orb - all powered by Coinbase Developer Platform (CDP) Smart Accounts and CDP Paymaster gas sponsorship.
 
 This public repository contains Fazer's verified Base Mainnet escrow smart contracts, full Foundry unit/fuzz/red-team/invariant test suite, and technical architecture and security documentation for judges, auditors, and public verification.
 

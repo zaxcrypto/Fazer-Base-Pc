@@ -3,7 +3,7 @@
   <h1>Fazer</h1>
   <p><strong>Built for payments and onchain finance on Base Mainnet (Chain ID 8453).</strong></p>
   <p>
-    Send USDC, ETH, and tokenized stocks to social handles, swap live equities via Jumper / LI.FI and 0x, earn yield and borrow on Morpho Blue vaults, chat and call with end-to-end encryption, and see deposits as they arrive with Orb or Mika.
+    Send USDC, ETH, and tokenized stocks to social handles, swap live equities via Jumper / LI.FI and 0x, earn yield and borrow on Morpho Blue vaults, and chat or call with end-to-end encryption.
   </p>
   <p>
     <a href="https://fazer.pro">Live App</a> ·
@@ -22,20 +22,6 @@
 </div>
 
 ---
-
-## Meet Orb and Mika
-
-Keep Fazer within reach on the sites you choose. Click the blue Orb or the Fazer logo under Mika to open your wallet in the browser side panel.
-
-| Orb · Payment received | Mika · Incoming call |
-| :---: | :---: |
-| ![A 5 USDC receipt beside the floating blue Orb](./assets/orb-receipt.png) | ![Mika holding a phone beside the answer and decline controls](./assets/mika-ring.png) |
-
-**Orb** keeps things compact. See incoming payments, answer or decline calls, and mute or hang up without leaving your tab. [Watch the Orb demo](#5-orb-and-mika-in-action).
-
-**Mika** brings the same controls to a pixel-art companion. She celebrates incoming USDC, puts on headphones during calls, and falls asleep when things go quiet. Tap her for a flying kiss, or press and drag her to either edge. The kiss plays locally without a network request.
-
-In extension builds with Mika, open **Settings > Extension**, turn on **Floating Orb**, then choose **Customize**. Pick a companion and adjust Mika from 60% to 100% with the size slider. Use **Orb Websites** to choose where she appears.
 
 ## Product Showcase (Base Mainnet)
 
@@ -109,7 +95,27 @@ The Fazer Chrome Extension brings onchain payments and alerts right alongside yo
 - **X Profile Pending-Payment Card**: Viewing an X profile displays a clean **"Powered By Fazer"** card showing pending unclaimed payments and verified wallet state without running background polling loops.
 - **Customizable Orb Site Controls**: Users manage built-in sites, custom domains (up to 50), or all-websites access directly inside the in-app Orb Websites drawer.
 
-### 5. Orb and Mika in action
+#### Meet Orb and Mika
+
+Choose how Fazer appears on the sites you use. Orb keeps payment alerts compact. Mika adds a pixel-art companion whose gestures help you spot a deposit or follow a call while you keep browsing.
+
+| Orb · Deposit alert | Mika · Incoming call |
+| :---: | :---: |
+| ![Orb showing a 5 USDC deposit](./assets/orb-receipt.png) | ![Mika with answer and decline buttons](./assets/mika-ring.png) |
+
+#### Mika in action
+
+| Idle | On a call |
+| :---: | :---: |
+| ![Mika resting on the Fazer logo at the right edge](./assets/mika-idle.png) | ![Mika wearing headphones next to the call timer and controls](./assets/mika-call.png) |
+| Mika sits at the edge of your tab. Tap her for a flying kiss, drag her out of the way, or click the Fazer logo to open your wallet. | Answer a call from your tab. Mika puts on headphones, and the call bar shows who you’re talking to, how long you’ve been connected, and controls to mute or hang up. |
+| **Funds received** | **Funds sent** |
+| ![Mika raising a coin beside a 5 USDC receipt](./assets/mika-received.png) | ![Mika sitting quietly on the left after an outgoing payment](./assets/mika-sent.png) |
+| When a USDC deposit arrives, Mika lifts a coin and the amount appears beside her. You can see what came in without opening the wallet. | After you send a payment, Mika stays quiet so a second alert won’t cover your page. Open **Activity** in your wallet to check the payment status. |
+
+**Customize your companion** in **Settings > Extension**. Turn on **Floating Orb**, open **Customize**, and choose Orb or Mika. Mika starts at 80% size and adjusts from 60% to 100%. Choose **Orb Websites** to control where your companion appears.
+
+#### Orb notifications and call controls
 
 <div align="center">
   <img src="./assets/fazer-orb-demo.gif" alt="Fazer Floating Orb animated demo showing instant Base Mainnet USDC deposit, tokenized stock deposit, and incoming E2EE call" width="760" />
@@ -119,7 +125,7 @@ The Fazer Chrome Extension brings onchain payments and alerts right alongside yo
 - **Asset-Aware Pills**: Instant pills show exact amounts, chain badges (`Base`), and real inline token logos for all **20 default Manage Assets tokens and stocks** (`USDC`, `ETH`, `AAPL`, `AMZN`, `AMD`, `ANT`, `CRCL`, `GOOGL`, `MCD`, `META`, `MSFT`, `MSTR`, `NFLX`, `NOW`, `NVDA`, `ORCL`, `PLTR`, `SNDK`, `SPCX`, `TSLA`), falling back cleanly to a circular **Fazer logo** for other catalog stocks.
 - **Live Incoming Call Controls**: Incoming E2EE calls pop straight out of the Orb in a compact Dynamic Island pill with one-click Accept / Decline synced with the web app.
 
-### 6. End-to-End Encrypted Chat & Voice Calls
+### 5. End-to-End Encrypted Chat & Voice Calls
 
 - **E2EE Messaging**: Direct user-to-user messaging encrypted client-side before leaving the device.
 - **WebRTC Voice Calls**: Low-latency voice calling integrated with the web app's top Dynamic Island and the extension's floating Orb.

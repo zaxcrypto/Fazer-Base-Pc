@@ -3,7 +3,7 @@
   <h1>Fazer</h1>
   <p><strong>Built for payments and onchain finance on Base Mainnet (Chain ID 8453).</strong></p>
   <p>
-    Send USDC, ETH, and tokenized stocks to social handles, swap live equities via Jumper / LI.FI and 0x, earn yield and borrow on Morpho Blue vaults, chat and call with end-to-end encryption, and receive instant zero-polling deposit alerts in the floating Fazer Orb.
+    Send USDC, ETH, and tokenized stocks to social handles, swap live equities via Jumper / LI.FI and 0x, earn yield and borrow on Morpho Blue vaults, chat and call with end-to-end encryption, and see deposits as they arrive with Orb or Mika.
   </p>
   <p>
     <a href="https://fazer.pro">Live App</a> ·
@@ -22,6 +22,20 @@
 </div>
 
 ---
+
+## Meet Orb and Mika
+
+Keep Fazer within reach on the sites you choose. Click the blue Orb or the Fazer logo under Mika to open your wallet in the browser side panel.
+
+| Orb · Payment received | Mika · Incoming call |
+| :---: | :---: |
+| ![A 5 USDC receipt beside the floating blue Orb](./assets/orb-receipt.png) | ![Mika holding a phone beside the answer and decline controls](./assets/mika-ring.png) |
+
+**Orb** keeps things compact. See incoming payments, answer or decline calls, and mute or hang up without leaving your tab. [Watch the Orb demo](#5-orb-and-mika-in-action).
+
+**Mika** brings the same controls to a pixel-art companion. She celebrates incoming USDC, puts on headphones during calls, and falls asleep when things go quiet. Tap her for a flying kiss, or press and drag her to either edge. The kiss plays locally without a network request.
+
+In extension builds with Mika, open **Settings > Extension**, turn on **Floating Orb**, then choose **Customize**. Pick a companion and adjust Mika from 60% to 100% with the size slider. Use **Orb Websites** to choose where she appears.
 
 ## Product Showcase (Base Mainnet)
 
@@ -43,7 +57,7 @@
 | **Vaults & Yield** | **Morpho Blue** curated vaults on Base Mainnet: supply `USDC` to earn yield, supply tokenized stocks as collateral, borrow `USDC`, repay debt, and withdraw collateral |
 | **Social Payments** | Send `USDC`, `ETH`, or tokenized stocks to **X**, **Telegram**, **Discord**, **GitHub**, and **Farcaster** handles using deterministic onchain escrow keys, optional **claim passwords**, and automatic refund timers |
 | **Chrome Extension** | **Side Panel only** wallet UI framed inside the isolated `fazer.pro` origin (zero private keys in extension), Passkey-first + 6-digit Payment PIN intent verification, and X profile pending-payment widget |
-| **Floating Fazer Orb** | Zero-polling **Web Push** notifications woken directly by Coinbase CDP webhooks for instant Base `USDC` and tokenized stock deposit alerts plus live Dynamic Island incoming call controls |
+| **Orb and Mika** | Zero-polling **Web Push** notifications woken directly by Coinbase CDP webhooks for instant Base `USDC` and tokenized stock deposit alerts plus live Dynamic Island incoming call controls |
 | **Chat & Voice Calls** | End-to-end encrypted (E2EE) direct messaging and WebRTC voice calling synchronized between the web app and the floating Orb with silent accept support |
 | **Security Model** | Passkeys (WebAuthn), 6-digit Payment PIN, 2FA/2SV, App Lock, Fetch Metadata CSRF enforcement, strict per-user cache isolation, and verified Foundry escrow contracts |
 
@@ -95,7 +109,7 @@ The Fazer Chrome Extension brings onchain payments and alerts right alongside yo
 - **X Profile Pending-Payment Card**: Viewing an X profile displays a clean **"Powered By Fazer"** card showing pending unclaimed payments and verified wallet state without running background polling loops.
 - **Customizable Orb Site Controls**: Users manage built-in sites, custom domains (up to 50), or all-websites access directly inside the in-app Orb Websites drawer.
 
-### 5. Floating Fazer Orb (Zero-Polling Real-Time Push)
+### 5. Orb and Mika in action
 
 <div align="center">
   <img src="./assets/fazer-orb-demo.gif" alt="Fazer Floating Orb animated demo showing instant Base Mainnet USDC deposit, tokenized stock deposit, and incoming E2EE call" width="760" />
